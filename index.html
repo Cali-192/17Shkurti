@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRENARE KOSOVË | Kuizi i Pavarësisë</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="kuizi.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="date-badge">17 SHKURT 2008</span>
+            <h1>KOSOVA SHTET <br> <span class="gold-text">I PAVARUR</span></h1>
+            <p>Festojmë rrugëtimin tonë me krenari dhe dinjitet.</p>
+            <a href="#quiz-container" class="btn-main">FILLO KUIZIN</a>
+        </div>
+    </header>
+
+    <div class="stats-bar">
+        <div class="stat-item">
+            <strong>17.02.2008</strong>
+            <span>Data Historike</span>
+        </div>
+        <div class="stat-item border-x">
+            <strong>110+</strong>
+            <span>Njohje</span>
+        </div>
+        <div class="stat-item">
+            <strong>VENDI YNË</strong>
+            <span>Krenaria Jonë</span>
+        </div>
+    </div>
+
+    <main class="quiz-section" id="quiz-container">
+        <div class="quiz-card">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-fill"></div>
+            </div>
+
+            <div class="quiz-body">
+                <div id="question-section">
+                    <div class="quiz-header">
+                        <span id="question-number" class="q-count">Pyetja 1/40</span>
+                        <span class="q-tag">17 SHKURTI 🇽🇰</span>
+                    </div>
+                    <h2 id="question-text">Duke u ngarkuar...</h2>
+                    <div id="answer-buttons" class="answers-grid"></div>
+                </div>
+
+                <div id="result-section" class="hidden">
+                    <div class="result-content">
+                        <div class="icon" id="result-icon">🏆</div>
+                        <h2>Rezultati Përfundimtar</h2>
+                        
+                        <div class="score-box">
+                            <span id="score-text">0/40</span>
+                        </div>
+
+                        <div id="rank-badge" style="margin: 10px 0; font-weight: 800; color: #00247d; font-size: 1.5rem; text-transform: uppercase;"></div>
+                        
+                        <p id="result-message">Urime për njohuritë e treguara!</p>
+                        
+                        <div class="share-actions" style="margin-top: 20px;">
+                            <button class="btn-restart">PROVO PËRSËRI</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="protest-call">
+        <div class="protest-content">
+            <h2 class="protest-slogan">LIRIA KA EMËR!</h2>
+            <p class="protest-desc">
+                Historia nuk shkruhet vetëm në libra, por edhe në sheshe. 
+                Të martën, me 17 shkurt, bëhu zëri që kërkon drejtësi!
+            </p>
+            
+            <div class="protest-images">
+                <img src="thaqi.jpeg" alt="Hashim Thaçi 1" class="protest-img">
+                <img src="hashimi.jpeg" alt="Hashim Thaçi 2" class="protest-img">
+            </div>
+
+            <div class="protest-info">
+                <div class="info-box">
+                    <i class="fas fa-calendar-day"></i>
+                    <span>E MARTË, 17 SHKURT</span>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-clock"></i>
+                    <span>ORA 14:00</span>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>PRISHTINË</span>
+                </div>
+            </div>
+            
+            <button class="btn-protest">BASHKOHU EDHE TI</button>
+        </div>
+    </section>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="Himni i Kosovës.mp4" type="audio/mp4">
+    </audio>
+
+    <div id="music-control" onclick="toggleMusic()" style="position: fixed; bottom: 20px; left: 20px; z-index: 1000; cursor: pointer; background: rgba(0,36,125,0.9); border: 2px solid #ffcd00; padding: 10px; border-radius: 50%; color: white; width: 50px; height: 50px; display: none; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+        <i id="music-icon" class="fas fa-volume-up"></i>
+    </div>
+
+    <footer>
+    <p>Krijuar me ❤️ nga <a href="https://www.ensargashi.com" target="_blank" class="footer-link">Ensar Gashi</a></p>
+    <small>Gëzuar Pavarësinë, Kosovë! 🇽🇰</small>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="kuizi.js"></script>
+</body>
+</html>
