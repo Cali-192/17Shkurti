@@ -169,7 +169,7 @@ function showResults() {
         message.innerText = "Mirë! Ke njohuri të qëndrueshme mbi Kosovën. 🇽🇰";
         resultIcon.innerText = "⭐";
     } else {
-        rankBadge.innerText = "FILLER";
+        rankBadge.innerText = "FILLESTAR";
         message.innerText = "Vazhdo të mësosh për historinë tonë të lavdishme! 🇽🇰";
         resultIcon.innerText = "📚";
     }
@@ -271,4 +271,5 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
 });
